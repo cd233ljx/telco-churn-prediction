@@ -1,0 +1,270 @@
+{
+  "version": "1.1",
+  "seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "inner_shuffle": true,
+  "scoring": "average_precision",
+  "threshold": 0.5,
+  "ap_tolerance": 0.005,
+  "preference": [
+    "LR",
+    "CART",
+    "KNN",
+    "RF",
+    "XGB"
+  ],
+  "importance_repeats": 10,
+  "boosting_backend": "XGB",
+  "fallback_reason": null,
+  "baseline": {
+    "Dummy": {
+      "strategy": "prior"
+    },
+    "LR": {
+      "max_iter": 2000,
+      "solver": "lbfgs",
+      "C": 1
+    },
+    "KNN": {
+      "n_neighbors": 5,
+      "weights": "uniform",
+      "p": 2
+    },
+    "CART": {
+      "criterion": "gini",
+      "max_depth": null,
+      "min_samples_leaf": 1
+    },
+    "RF": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 1
+    },
+    "XGB": {
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "tree_method": "hist",
+      "objective": "binary:logistic",
+      "eval_metric": "logloss"
+    },
+    "GB": {
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.1
+    }
+  },
+  "grids": {
+    "LR": {
+      "C": [
+        0.01,
+        0.1,
+        1,
+        10
+      ]
+    },
+    "KNN": {
+      "n_neighbors": [
+        5,
+        11,
+        21,
+        31
+      ],
+      "weights": [
+        "uniform",
+        "distance"
+      ]
+    },
+    "CART": {
+      "max_depth": [
+        3,
+        5,
+        8,
+        null
+      ],
+      "min_samples_leaf": [
+        5,
+        20
+      ]
+    },
+    "RF": {
+      "n_estimators": [
+        200,
+        400
+      ],
+      "max_depth": [
+        5,
+        10,
+        null
+      ],
+      "min_samples_leaf": [
+        2,
+        10
+      ]
+    },
+    "XGB": {
+      "n_estimators": [
+        100,
+        300
+      ],
+      "max_depth": [
+        3,
+        5
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ]
+    },
+    "GB": {
+      "n_estimators": [
+        100,
+        300
+      ],
+      "max_depth": [
+        3,
+        5
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ]
+    }
+  },
+  "conditions": [
+    {
+      "id": "Dummy_F0_W0_T0",
+      "model": "Dummy",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "LR_F0_W0_T0",
+      "model": "LR",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "LR_F0_W0_T1",
+      "model": "LR",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T1"
+    },
+    {
+      "id": "LR_F1_W0_T0",
+      "model": "LR",
+      "features": "F1",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "LR_F1_W1_T0",
+      "model": "LR",
+      "features": "F1",
+      "weight": "W1",
+      "tuning": "T0"
+    },
+    {
+      "id": "LR_F1_W0_T1",
+      "model": "LR",
+      "features": "F1",
+      "weight": "W0",
+      "tuning": "T1"
+    },
+    {
+      "id": "LR_F1_W1_T1",
+      "model": "LR",
+      "features": "F1",
+      "weight": "W1",
+      "tuning": "T1"
+    },
+    {
+      "id": "KNN_F0_W0_T0",
+      "model": "KNN",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "KNN_F0_W0_T1",
+      "model": "KNN",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T1"
+    },
+    {
+      "id": "CART_F0_W0_T0",
+      "model": "CART",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "CART_F0_W0_T1",
+      "model": "CART",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T1"
+    },
+    {
+      "id": "RF_F0_W0_T0",
+      "model": "RF",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "RF_F0_W0_T1",
+      "model": "RF",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T1"
+    },
+    {
+      "id": "RF_F1_W0_T0",
+      "model": "RF",
+      "features": "F1",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "RF_F1_W1_T0",
+      "model": "RF",
+      "features": "F1",
+      "weight": "W1",
+      "tuning": "T0"
+    },
+    {
+      "id": "RF_F1_W0_T1",
+      "model": "RF",
+      "features": "F1",
+      "weight": "W0",
+      "tuning": "T1"
+    },
+    {
+      "id": "RF_F1_W1_T1",
+      "model": "RF",
+      "features": "F1",
+      "weight": "W1",
+      "tuning": "T1"
+    },
+    {
+      "id": "XGB_F0_W0_T0",
+      "model": "XGB",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T0"
+    },
+    {
+      "id": "XGB_F0_W0_T1",
+      "model": "XGB",
+      "features": "F0",
+      "weight": "W0",
+      "tuning": "T1"
+    }
+  ]
+}

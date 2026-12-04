@@ -1,0 +1,12 @@
+﻿attribute,level,n,churn_yes,churn_rate
+Contract,Month-to-month,3102,1326,0.4274661508704062
+Contract,One year,1173,130,0.11082693947144075
+Contract,Two year,1359,39,0.02869757174392936
+PaymentMethod,Bank transfer (automatic),1244,201,0.16157556270096463
+PaymentMethod,Credit card (automatic),1213,181,0.14921681780708987
+PaymentMethod,Electronic check,1891,865,0.4574299312533051
+PaymentMethod,Mailed check,1286,248,0.19284603421461896
+tenure_group,0–6,1170,611,0.5222222222222223
+tenure_group,7–12,567,211,0.37213403880070545
+tenure_group,13–24,818,234,0.2860635696821516
+tenure_group,25+,3079,439,0.14257875933744724

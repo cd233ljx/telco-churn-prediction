@@ -1,0 +1,5 @@
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+configs/telco_split_manifest.json -text
+*.png binary

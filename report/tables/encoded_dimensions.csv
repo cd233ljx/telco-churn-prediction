@@ -1,0 +1,13 @@
+﻿features,fit_scope,numeric,one_hot,total
+F0,outer_1,3,43,46
+F0,outer_2,3,43,46
+F0,outer_3,3,43,46
+F0,outer_4,3,43,46
+F0,outer_5,3,43,46
+F0,full_development,3,43,46
+F1,outer_1,4,47,51
+F1,outer_2,4,47,51
+F1,outer_3,4,47,51
+F1,outer_4,4,47,51
+F1,outer_5,4,47,51
+F1,full_development,4,47,51
